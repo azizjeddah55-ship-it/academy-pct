@@ -1,0 +1,26 @@
+[
+  {
+    "courseName": "العمل الحر",
+    "traineeName": "دكتور \\عزيز",
+    "issuedAt": "2026-10-13T16:23:30.200Z",
+    "certificateNumber": "APCT-2026-000001"
+  },
+  {
+    "courseName": "تدريب أسرة المعاق",
+    "traineeName": "كمة تنام",
+    "issuedAt": "2026-10-19T19:35:44.557Z",
+    "certificateNumber": "00002-2026"
+  },
+  {
+    "courseName": "أساسيات الذكاء الاصطناعي",
+    "traineeName": "Abdulaziz Mousa",
+    "issuedAt": "2026-11-29T13:34:06.910Z",
+    "certificateNumber": "00003-2026"
+  },
+  {
+    "courseName": "العمل الحر",
+    "traineeName": "علي بن حسن",
+    "issuedAt": "2026-11-29T14:04:27.120Z",
+    "certificateNumber": "00004-2026"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "1792524870597-3y9lip",
+    "course": "ai-career-money",
+    "traineeName": "عبدالعزيز موسى",
+    "receiptName": "نورة مبارك",
+    "amount": "100$",
+    "country": "عمان",
+    "createdAt": "2026-10-20T19:34:30.598Z",
+    "status": "approved",
+    "activationCode": "456456"
+  },
+  {
+    "id": "1792525610454-oupvaj",
+    "course": "ai-career-money",
+    "traineeName": "عبدالعزيز موسى",
+    "receiptName": "نورة مبارك",
+    "amount": "100$",
+    "country": "الجزائر",
+    "createdAt": "2026-10-20T19:46:50.454Z",
+    "status": "approved",
+    "activationCode": "123123"
+  },
+  {
+    "id": "1792529775656-vcw70y",
+    "course": "ai-career-money",
+    "traineeName": "عبدالعزيز موسى",
+    "receiptName": "نورة مبارك",
+    "amount": "100$",
+    "country": "الجزائر",
+    "createdAt": "2026-10-20T20:56:15.656Z",
+    "status": "approved",
+    "activationCode": "12121212"
+  },
+  {
+    "id": "1793431578337-i89uhj",
+    "course": "tot",
+    "traineeName": "تجربة نظام",
+    "receiptName": "نورة مبارك",
+    "amount": "70",
+    "country": "الجزائر",
+    "createdAt": "2026-10-31T07:26:18.337Z",
+    "status": "approved",
+    "activationCode": "13131313",
+    "registrationId": "1793431535619-r9gj18"
+  },
+  {
+    "id": "1793474834360-4h6qjv",
+    "course": "tot",
+    "traineeName": "علي بن حسن",
+    "receiptName": "نورة مبارك",
+    "amount": "70",
+    "country": "الجزائر",
+    "createdAt": "2026-10-31T19:27:14.360Z",
+    "status": "approved",
+    "activationCode": "1234512345",
+    "registrationId": "1793474121975-fdptfc"
+  },
+  {
+    "id": "1795961256381-d9zh0x",
+    "course": "tot",
+    "traineeName": "aziz",
+    "receiptName": "aziz",
+    "amount": "70",
+    "country": "الجزائر",
+    "createdAt": "2026-11-29T14:07:36.381Z",
+    "status": "pending",
+    "activationCode": "",
+    "registrationId": "1795961177377-qhuyqf"
+  }
+]
