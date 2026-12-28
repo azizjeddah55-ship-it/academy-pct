@@ -991,5 +991,24 @@
     "paymentStatus": "غير مدفوع",
     "registrationStatus": "جديد",
     "createdAt": "2026-11-29T14:06:17.378Z"
+  },
+  {
+    "id": "1798204240414-uxmw48",
+    "course": "أساسيات الذكاء الاصطناعي",
+    "fullName": "كمة تنام",
+    "gender": "ذكر",
+    "age": "53",
+    "email": "azizjeddah55@hotmail.com",
+    "phone": "+966 54 024 0572",
+    "country": "الجزائر",
+    "city": "جدة",
+    "education": "الثانوية العامة",
+    "job": "كنمةكمة",
+    "workplace": "ظمةم",
+    "experience": "",
+    "desiredCourses": "",
+    "paymentStatus": "غير مدفوع",
+    "registrationStatus": "جديد",
+    "createdAt": "2026-12-25T13:10:40.414Z"
   }
 ]

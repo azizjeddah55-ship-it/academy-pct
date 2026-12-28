@@ -1,4 +1,5 @@
 "use client";
+export const dynamic = 'force-dynamic';
 import { useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
 
@@ -7,7 +8,7 @@ function ContentInner(){
   const slug = p.get("slug")||"freelancing";
   const courseName = p.get("course")||"الدورة";
   const [pdfOpened,setPdfOpened]=useState(false);
-  const base=`/uploads/${slug}`;
+  const base=`https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/uploads/${slug}`;
 
   const handleOpenPdf = () => {
     // يفتح في تبويب جديد

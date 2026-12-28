@@ -1,4 +1,5 @@
 "use client";
+export const dynamic = 'force-dynamic';
 
 import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -12,7 +13,7 @@ function ContentInner() {
 
   const courseName = "الذكاء الاصطناعي — مهنة ومال";
   const slug = "ai-career-money";
-  const base = "/uploads/ai-career-money";
+  const base = "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/uploads/ai-career-money";
 
   const lessons = [
     "الذكاء الاصطناعي وفهم المستقبل",

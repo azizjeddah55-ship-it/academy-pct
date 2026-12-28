@@ -1,13 +1,14 @@
 "use client";
+export const dynamic = 'force-dynamic';
 import { useState } from "react";
 import Link from "next/link";
 import Navbar from "./Navbar";
 
 const introVideos = [
-  { title: "فيديو تعريفي بالأكاديمية", src: "/videos/video1.mp4" },
-  { title: "برامجنا التدريبية", src: "/videos/video2.mp4" },
-  { title: "رسالتنا ورؤيتنا", src: "/videos/video3.mp4" },
-  { title: "مجتمع الأكاديمية", src: "/videos/video4.mp4" },
+  { title: "فيديو تعريفي بالأكاديمية", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video1.mp4" },
+  { title: "برامجنا التدريبية", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video2.mp4" },
+  { title: "رسالتنا ورؤيتنا", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video3.mp4" },
+  { title: "مجتمع الأكاديمية", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video4.mp4" },
 ];
 
 const courses = [
@@ -33,7 +34,7 @@ export default function Home() {
 
       {/* Hero - الفيديو الكبير فوق الكل */}
       <section style={{ height: "85vh", minHeight: "540px", maxHeight: "920px" }} className="relative w-full overflow-hidden bg-slate-950">
-<video style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "center", display: "block", backgroundColor: "black" }} src="/hero.mp4?v=2" controls autoPlay muted  playsInline preload="auto" />        <div style={{ pointerEvents: "none" }} className="absolute inset-0 bg-gradient-to-b from-slate-950/35 via-slate-950/15 to-slate-950/80" />
+<video style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "center", display: "block", backgroundColor: "black" }} src="https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/hero.mp4?v=2" controls autoPlay muted  playsInline preload="auto" />        <div style={{ pointerEvents: "none" }} className="absolute inset-0 bg-gradient-to-b from-slate-950/35 via-slate-950/15 to-slate-950/80" />
       </section>
 
       <Navbar />
@@ -127,7 +128,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
             <div className="overflow-hidden rounded-3xl border border-amber-300 bg-white shadow-sm"><div className="border-b border-amber-200 bg-slate-900 px-6 py-4 text-center"><h3 className="text-xl font-black text-amber-300">أخبار الأكاديمية</h3></div><div className="h-[380px] w-full overflow-hidden"><img src="/news-new.jpg" alt="أخبار الأكاديمية" className="h-full w-full object-cover object-center" /></div></div>
-            <div className="overflow-hidden rounded-3xl border border-amber-300 bg-white shadow-sm"><div className="border-b border-amber-200 bg-slate-900 px-6 py-4 text-center"><h3 className="text-xl font-black text-amber-300">إعلانات المتميزين</h3></div><div className="h-[380px] w-full overflow-hidden bg-black"><video src="/ad-video.mp4" controls muted playsInline preload="metadata" onMouseEnter={(e) => { e.currentTarget.currentTime = 0; e.currentTarget.play(); }} onMouseLeave={(e) => { e.currentTarget.pause(); }} className="h-full w-full object-contain" /></div></div>
+            <div className="overflow-hidden rounded-3xl border border-amber-300 bg-white shadow-sm"><div className="border-b border-amber-200 bg-slate-900 px-6 py-4 text-center"><h3 className="text-xl font-black text-amber-300">إعلانات المتميزين</h3></div><div className="h-[380px] w-full overflow-hidden bg-black"><video src="https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/ad-video.mp4" controls muted playsInline preload="metadata" onMouseEnter={(e) => { e.currentTarget.currentTime = 0; e.currentTarget.play(); }} onMouseLeave={(e) => { e.currentTarget.pause(); }} className="h-full w-full object-contain" /></div></div>
           </div>
         </div>
       </section>
@@ -217,6 +218,7 @@ function ImageCard({ number, title, description, tone }: Props) {
 function FeatureCard({ number, title, description }: Props) { return (<div className="rounded-2xl border border-white/10 bg-white/5 p-6"><span className="text-sm font-black text-amber-300">{number}</span><h3 className="mt-3 text-lg font-black">{title}</h3><p className="mt-2 text-sm leading-7 text-slate-300">{description}</p></div>); }
 function CourseCard({ title, description, href }: Props) { return (<Link href={href || "/training"} className="flex min-h-[280px] w-full flex-col items-center justify-center rounded-2xl border-2 border-amber-400 bg-slate-900 px-8 py-12 text-center shadow-xl transition duration-300 hover:-translate-y-1 hover:border-amber-300"><h3 className="text-4xl font-black text-amber-300 md:text-5xl">{title}</h3><p className="mt-6 text-2xl leading-relaxed text-white md:text-3xl">{description}</p></Link>); }
 function StatCard({ number, title, description }: Props) { return (<div className="flex min-h-[160px] flex-col items-center justify-center rounded-2xl border-2 border-slate-300 bg-gradient-to-br from-white via-slate-100 to-slate-200 p-7 text-center shadow-lg transition hover:-translate-y-1 hover:from-white hover:to-slate-100"><span className="text-base font-black text-emerald-900">{number}</span><h3 className="mt-3 text-xl font-black text-emerald-950 md:text-2xl">{title}</h3><p className="mt-2 text-sm font-bold text-emerald-950/90 md:text-base">{description}</p></div>); }
+
 
 
 

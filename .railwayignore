@@ -1,0 +1,7 @@
+﻿node_modules
+.next
+.git
+public/uploads
+public/videos
+public/ad-video.mp4
+public/hero.mp4

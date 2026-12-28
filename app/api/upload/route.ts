@@ -20,5 +20,5 @@ export async function POST(req: NextRequest) {
   const filePath = path.join(uploadDir, fileName);
   fs.writeFileSync(filePath, buffer);
 
-  return NextResponse.json({ ok: true, path: `/uploads/${slug}/${fileName}` });
+  return NextResponse.json({ ok: true, path: `https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/uploads/${slug}/${fileName}` });
 }

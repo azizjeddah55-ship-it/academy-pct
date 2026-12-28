@@ -1,4 +1,6 @@
 "use client";
+import { Suspense } from 'react';
+export const dynamic = 'force-dynamic';
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -25,7 +27,7 @@ const membershipData = {
   },
 };
 
-export default function MembershipSubscribe() {
+function InnerPage() {
   const searchParams = useSearchParams();
 
   const type = searchParams.get("type") as keyof typeof membershipData;
@@ -381,3 +383,5 @@ export default function MembershipSubscribe() {
     </main>
   );
 }
+
+export default function Page(props: any) { return <Suspense fallback={<div>Loading...</div>}><InnerPage {...props} /></Suspense>; }

@@ -1,4 +1,5 @@
 "use client";
+export const dynamic = 'force-dynamic';
 
 import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -10,7 +11,7 @@ function ContentInner() {
 
   const courseName = "تدريب أسرة المعاق";
   const slug = "family-disability";
-  const base = "/uploads/family-disability"; // غيره حسب مجلدك
+  const base = "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/uploads/family-disability"; // غيره حسب مجلدك
 
   const lessons = [
     "مفهوم الإعاقة وأنواعها",

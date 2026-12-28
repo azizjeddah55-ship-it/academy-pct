@@ -1,7 +1,9 @@
 "use client";
+import { Suspense } from 'react';
+export const dynamic = 'force-dynamic';
 import { useSearchParams } from "next/navigation";
 
-export default function FreelanceContentPage() {
+function InnerPage() {
   const searchParams = useSearchParams();
   const registrationId = searchParams.get("registrationId");
 
@@ -43,3 +45,5 @@ export default function FreelanceContentPage() {
     </main>
   );
 }
+
+export default function Page(props: any) { return <Suspense fallback={<div>Loading...</div>}><InnerPage {...props} /></Suspense>; }

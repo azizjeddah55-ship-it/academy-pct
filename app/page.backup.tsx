@@ -1,13 +1,13 @@
-﻿"use client";
+"use client";
 import { useState } from "react";
 import Link from "next/link";
 import Navbar from "./Navbar";
 
 const introVideos = [
-  { title: "فيديو تعريفي بالأكاديمية", src: "/videos/video1.mp4" },
-  { title: "برامجنا التدريبية", src: "/videos/video2.mp4" },
-  { title: "رسالتنا ورؤيتنا", src: "/videos/video3.mp4" },
-  { title: "مجتمع الأكاديمية", src: "/videos/video4.mp4" },
+  { title: "فيديو تعريفي بالأكاديمية", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video1.mp4" },
+  { title: "برامجنا التدريبية", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video2.mp4" },
+  { title: "رسالتنا ورؤيتنا", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video3.mp4" },
+  { title: "مجتمع الأكاديمية", src: "https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/videos/video4.mp4" },
 ];
 
 const courses = [
@@ -33,7 +33,7 @@ export default function Home() {
 
       {/* Hero - الفيديو الكبير فوق الكل */}
       <section style={{ height: "65vh", minHeight: "420px", maxHeight: "760px" }} className="relative w-full overflow-hidden bg-slate-950">
-<video style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "center", display: "block", backgroundColor: "black" }} src="/hero.mp4?v=2" controls autoPlay muted loop playsInline preload="auto" />        <div style={{ pointerEvents: "none" }} className="absolute inset-0 bg-gradient-to-b from-slate-950/35 via-slate-950/15 to-slate-950/80" />
+<video style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "center", display: "block", backgroundColor: "black" }} src="https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/hero.mp4?v=2" controls autoPlay muted loop playsInline preload="auto" />        <div style={{ pointerEvents: "none" }} className="absolute inset-0 bg-gradient-to-b from-slate-950/35 via-slate-950/15 to-slate-950/80" />
       </section>
 
       <Navbar />
@@ -128,7 +128,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
             <div className="overflow-hidden rounded-3xl border border-amber-300 bg-white shadow-sm"><div className="border-b border-amber-200 bg-slate-900 px-6 py-4 text-center"><h3 className="text-xl font-black text-amber-300">أخبار الأكاديمية</h3></div><div className="h-[380px] w-full overflow-hidden"><img src="/news-new.jpg" alt="أخبار الأكاديمية" className="h-full w-full object-cover object-center" /></div></div>
-            <div className="overflow-hidden rounded-3xl border border-amber-300 bg-white shadow-sm"><div className="border-b border-amber-200 bg-slate-900 px-6 py-4 text-center"><h3 className="text-xl font-black text-amber-300">إعلانات المتميزين</h3></div><div className="h-[380px] w-full overflow-hidden bg-black"><video src="/ad-video.mp4" controls muted playsInline preload="metadata" onMouseEnter={(e) => { e.currentTarget.currentTime = 0; e.currentTarget.play(); }} onMouseLeave={(e) => { e.currentTarget.pause(); }} className="h-full w-full object-contain" /></div></div>
+            <div className="overflow-hidden rounded-3xl border border-amber-300 bg-white shadow-sm"><div className="border-b border-amber-200 bg-slate-900 px-6 py-4 text-center"><h3 className="text-xl font-black text-amber-300">إعلانات المتميزين</h3></div><div className="h-[380px] w-full overflow-hidden bg-black"><video src="https://jrjsnnkubbeptbwwasoc.supabase.co/storage/v1/object/public/academy-media/ad-video.mp4" controls muted playsInline preload="metadata" onMouseEnter={(e) => { e.currentTarget.currentTime = 0; e.currentTarget.play(); }} onMouseLeave={(e) => { e.currentTarget.pause(); }} className="h-full w-full object-contain" /></div></div>
           </div>
         </div>
       </section>

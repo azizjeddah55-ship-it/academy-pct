@@ -1,3 +1,4 @@
+﻿export const dynamic = 'force-dynamic';
 import Link from "next/link";
 
 export default function TOT201Page() {
@@ -19,8 +20,7 @@ export default function TOT201Page() {
             </div>
           </div>
 
-          <Link className="inline-flex items-center justify-center rounded-xl border-2 border-slate-300 bg-white px-7 py-3 text-lg font-black text-slate-950 shadow-md transition hover:border-blue-600 hover:bg-slate-50"
-            href="/"
+          <Link href="/"
             className="rounded-full border border-white/20 px-5 py-2 text-sm text-white transition hover:bg-white/10"
           >
             الصفحة الرئيسية
@@ -407,3 +407,4 @@ function AxisCard({
     </div>
   );
 }
+
