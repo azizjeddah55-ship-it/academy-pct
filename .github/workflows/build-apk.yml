@@ -15,11 +15,12 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
       - run: npm install --legacy-peer-deps
       - run: mkdir -p out && echo "OK" > out/index.html
       - run: npx cap sync android
-      - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - run: cd android && chmod +x gradlew && ./gradlew assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: academy-app-debug
