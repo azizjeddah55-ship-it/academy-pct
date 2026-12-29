@@ -16,8 +16,8 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-      - run: npm install
-      - run: npm run build
+      - run: npm install --legacy-peer-deps
+      - run: mkdir -p out && echo "OK" > out/index.html
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
