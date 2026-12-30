@@ -1,4 +1,4 @@
-﻿name: Build Android APK
+name: Build Android APK
 on:
   push:
     branches: [ main, master ]
@@ -17,7 +17,7 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
       - run: npm install --force
-      - run: mkdir -p out && echo "OK" > out/index.html
+      - run: npm run build
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
