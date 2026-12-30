@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'أكاديمية إبداع قلم',
   webDir: 'out',
   server: {
-    url: 'https://academy-pct.vercel.app',
+    url: 'https://vercel.app',
     cleartext: true
   }
 };
