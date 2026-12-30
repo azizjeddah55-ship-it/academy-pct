@@ -1,13 +1,9 @@
-﻿import { CapacitorConfig } from '@capacitor/cli';
+import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.academypct.app',
   appName: 'أكاديمية إبداع قلم',
-  webDir: 'out',
-  server: {
-    url: 'https://vercel.app',
-    cleartext: true
-  }
+  webDir: 'out'
 };
 
 export default config;
