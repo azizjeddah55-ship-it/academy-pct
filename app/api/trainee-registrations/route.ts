@@ -4,7 +4,7 @@ import path from "path";
 
 export const runtime = "nodejs";
 
-const dataDirectory = path.join(process.cwd(), "data");
+const dataDirectory = process.env.VERCEL ? "/tmp" : path.join(process.cwd(), "data");
 const filePath = path.join(
   dataDirectory,
   "trainee-registrations.json"
