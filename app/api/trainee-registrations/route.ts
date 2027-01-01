@@ -154,7 +154,7 @@ export async function POST(request: Request) {
         .toString(36)
         .slice(2, 8)}`,
 
-      course: String(data.course).trim(),
+      course: String(data.course || data.courseTitle || "دورة تدريبية").trim(),
       fullName: String(data.fullName).trim(),
       gender: String(data.gender).trim(),
       age: String(data.age).trim(),
@@ -196,7 +196,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         success: false,
-        message: "حدث خطأ أثناء حفظ بيانات المتدرب",
+        message: "خطأ: " + (error instanceof Error ? error.message : String(error)),
       },
       { status: 500 }
     );
